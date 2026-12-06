@@ -19,8 +19,8 @@ permissions:
 
 jobs:
   check:
-    uses: t-d-d/gh-governor/.github/workflows/heartbeat-check.yml@ffa7dd6156c42e4ebf94c8373e0bb4e16243cebd
+    uses: t-d-d/gh-governor/.github/workflows/heartbeat-check.yml@1797eadd238113aca030f576a0d80d082dd2c715
     with:
-      commit: ffa7dd6156c42e4ebf94c8373e0bb4e16243cebd
+      commit: 1797eadd238113aca030f576a0d80d082dd2c715
       tolerance-hours: 3
       labels: heartbeat
