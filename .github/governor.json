@@ -1,6 +1,6 @@
 {
-  "$schema": "https://raw.githubusercontent.com/t-d-d/gh-governor/ffa7dd6156c42e4ebf94c8373e0bb4e16243cebd/schema/governor.schema.json",
-  "environment": "grantlink",
+  "$schema": "https://raw.githubusercontent.com/t-d-d/gh-governor/1797eadd238113aca030f576a0d80d082dd2c715/schema/governor.schema.json",
+  "runsOn": { "environment": "grantlink" },
   "workflows": { "ci": ".github/workflows/gate.yml" },
   "pickup": {
     "ready": ["mode: afk"],
